@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="คู่มือการปฏิบัติงานสารบรรณอิเล็กทรอนิกส์และงานสารบรรณภาครัฐ อ้างอิงระเบียบสำนักนายกรัฐมนตรีว่าด้วยงานสารบรรณ พ.ศ. 2526 และที่แก้ไขเพิ่มเติมถึงฉบับที่ 4 พ.ศ. 2564">
+<title>คู่มือการปฏิบัติงานสารบรรณอิเล็กทรอนิกส์และงานสารบรรณภาครัฐ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1e3a8a;--navy2:#14295f;--gold:#d97706;--gold-light:#fff7e8;--ink:#1f2937;--muted:#64748b;--line:#e2e8f0;--paper:#fff;--bg:#f3f6fb;--blue-light:#eff6ff;--green:#166534;--green-bg:#f0fdf4;--red:#991b1b;--red-bg:#fef2f2;--shadow:0 10px 30px rgba(15,35,80,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Sarabun',sans-serif;font-size:16px;line-height:1.72}
+a{color:var(--navy);text-decoration:none}a:hover{text-decoration:underline}
+.topbar{background:linear-gradient(120deg,var(--navy2),var(--navy));color:#fff;padding:18px 26px;display:flex;align-items:center;justify-content:space-between;gap:18px;position:sticky;top:0;z-index:20;box-shadow:0 4px 18px #10265b33}
+.brand{display:flex;align-items:center;gap:13px;min-width:0}.brand-mark{width:42px;height:42px;border:1px solid #ffffff66;border-radius:12px;display:grid;place-items:center;font-size:23px;color:#fbbf24;flex:none}.brand strong{display:block;font-size:18px;line-height:1.3}.brand small{display:block;color:#dbeafe;font-size:12px}
+.actions{display:flex;align-items:center;gap:8px}.btn{border:1px solid #ffffff55;background:#ffffff12;color:white;border-radius:9px;padding:8px 13px;font:600 14px 'Sarabun';cursor:pointer}.btn:hover{background:#ffffff25}.menu-btn{display:none}
+.search-wrap{background:#fff;border-bottom:1px solid var(--line);padding:14px 26px;position:sticky;top:78px;z-index:15}.search-inner{max-width:1500px;margin:auto;display:flex;align-items:center;gap:12px}.searchbox{position:relative;flex:1}.searchbox input{width:100%;border:1px solid #cbd5e1;border-radius:10px;padding:12px 42px 12px 15px;font:16px 'Sarabun';outline:none;background:#f8fafc}.searchbox input:focus{border-color:var(--navy);box-shadow:0 0 0 3px #1e3a8a18}.search-icon{position:absolute;right:14px;top:9px;color:var(--muted);font-size:20px}.search-count{font-size:13px;color:var(--muted);white-space:nowrap}
+.layout{max-width:1500px;margin:24px auto;display:grid;grid-template-columns:270px minmax(0,1fr);gap:24px;padding:0 22px;align-items:start}
+.sidebar{position:sticky;top:148px;max-height:calc(100vh - 170px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 12px;box-shadow:var(--shadow)}
+.side-label{font-size:11px;font-weight:700;letter-spacing:.08em;color:#94a3b8;padding:8px 12px 5px;text-transform:uppercase}.navlink{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:8px;color:#334155;font-size:14px;margin:2px 0}.navlink span{width:22px;text-align:center;color:#64748b}.navlink:hover,.navlink.active{background:#eff6ff;color:var(--navy);font-weight:600;text-decoration:none}.navlink.active span{color:var(--gold)}
+main{min-width:0}.hero{background:linear-gradient(125deg,#14295f,#1e3a8a 70%,#3156a5);border-radius:18px;color:white;padding:34px 36px;position:relative;overflow:hidden;box-shadow:var(--shadow)}.hero:after{content:"๏";position:absolute;right:30px;bottom:-75px;font-size:250px;line-height:1;color:#ffffff0d}.eyebrow{font-size:12px;letter-spacing:.12em;color:#fcd34d;font-weight:700}.hero h1{font-size:30px;line-height:1.35;margin:9px 0 12px;max-width:780px}.hero p{color:#dbeafe;max-width:780px;margin:0}.hero-meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.pill{border:1px solid #ffffff55;background:#ffffff12;border-radius:99px;padding:5px 11px;font-size:12px}
+.section{background:#fff;border:1px solid var(--line);border-radius:15px;padding:26px 28px;margin-top:22px;box-shadow:var(--shadow)}.section-head{display:flex;align-items:flex-start;gap:14px;margin-bottom:18px}.section-num{width:42px;height:42px;flex:none;border-radius:12px;background:var(--blue-light);color:var(--navy);display:grid;place-items:center;font-weight:700}.section h2{font-size:23px;color:var(--navy);margin:0;line-height:1.4}.section h3{font-size:18px;color:#1e3a8a;margin:22px 0 9px}.section h4{font-size:16px;margin:15px 0 6px;color:#334155}.lead{color:#475569;margin:4px 0 0}.muted{color:var(--muted)}.small{font-size:13px}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.info-card{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fff}.info-card h3,.info-card h4{margin:0 0 7px;color:var(--navy)}.info-card p{margin:0;color:#475569;font-size:14px}.tag{display:inline-block;background:#eff6ff;color:#1e40af;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600;margin:2px 3px 2px 0}
+.callout{border-left:4px solid var(--gold);background:var(--gold-light);padding:13px 16px;border-radius:0 9px 9px 0;margin:14px 0;color:#713f12}.callout.blue{border-color:#3b82f6;background:var(--blue-light);color:#1e3a8a}.callout.red{border-color:#dc2626;background:var(--red-bg);color:#7f1d1d}.callout.green{border-color:#16a34a;background:var(--green-bg);color:#14532d}
+table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:14px}th{background:#eaf0fb;color:#1e3a8a;text-align:left;font-weight:700}th,td{border:1px solid #dbe3ef;padding:9px 11px;vertical-align:top}tbody tr:nth-child(even){background:#fafcff}
+ul,ol{padding-left:24px}li{margin:4px 0}.steps{counter-reset:step;list-style:none;padding:0}.steps li{counter-increment:step;position:relative;padding:0 0 14px 43px;margin:0}.steps li:before{content:counter(step);position:absolute;left:0;top:0;width:29px;height:29px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:white;font-weight:700;font-size:13px}.steps li:after{content:"";position:absolute;left:14px;top:31px;bottom:0;border-left:1px dashed #cbd5e1}.steps li:last-child:after{display:none}
+.doc-sample{background:#fff;border:1px solid #cbd5e1;padding:24px 28px;margin:14px auto;max-width:780px;box-shadow:0 4px 14px #0f172a0c;font-size:14px;line-height:1.8;color:#111827}.doc-sample .center{text-align:center}.doc-sample .right{text-align:right}.doc-sample .indent{padding-left:35px}.doc-sample .blank{display:inline-block;min-width:180px;border-bottom:1px dotted #64748b}.doc-sample .doc-title{font-weight:700;text-align:center;margin:12px 0}.doc-sample .doc-line{margin:5px 0}
+.kbd{font-family:ui-monospace,monospace;background:#f1f5f9;border:1px solid #cbd5e1;border-radius:5px;padding:2px 6px;font-size:12px}
+footer{padding:25px;text-align:center;color:#64748b;font-size:12px}
+mark{background:#fde68a;color:#713f12;padding:0 2px;border-radius:2px}.no-results{display:none;padding:20px;background:#fff;border:1px dashed #cbd5e1;border-radius:12px;color:#64748b;text-align:center;margin-top:20px}
+@media(max-width:1000px){.layout{grid-template-columns:230px minmax(0,1fr);gap:16px;padding:0 14px}.section{padding:22px}.hero{padding:28px}.hero h1{font-size:26px}}
+@media(max-width:760px){.topbar{padding:13px 15px}.brand strong{font-size:15px}.brand small{font-size:10px}.brand-mark{width:36px;height:36px}.actions .print-label{display:none}.menu-btn{display:inline-block}.search-wrap{top:66px;padding:10px 14px}.search-count{display:none}.layout{display:block;margin:14px auto;padding:0 12px}.sidebar{display:none;position:fixed;z-index:30;top:0;left:0;bottom:0;width:min(300px,85vw);max-height:100vh;border-radius:0 14px 14px 0}.sidebar.open{display:block}.section{padding:18px;margin-top:15px}.hero{padding:24px 20px}.hero h1{font-size:23px}.grid2,.grid3{grid-template-columns:1fr}.section h2{font-size:20px}table{display:block;overflow-x:auto;white-space:normal}.doc-sample{padding:16px 14px}}
+@media print{ @page{size:A4;margin:15mm}body{background:#fff;font-size:11pt;color:#111}.topbar,.search-wrap,.sidebar,.actions,.menu-btn{display:none!important}.layout{display:block;margin:0;padding:0;max-width:none}.hero{background:#fff!important;color:#111;border:2px solid #1e3a8a;box-shadow:none;padding:18px 20px}.hero p,.eyebrow{color:#333}.hero:after{display:none}.hero h1{font-size:22pt;color:#1e3a8a}.section{box-shadow:none;border:1px solid #bbb;padding:16px 18px;margin:12px 0;break-inside:avoid}.section h2,.section h3{color:#1e3a8a}.info-card,.doc-sample{break-inside:avoid;box-shadow:none}.doc-sample{max-width:100%}a{color:inherit;text-decoration:none}table{font-size:9pt}th{background:#eaf0fb!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.callout{break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}footer{padding:10px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="brand-mark">๏</div><div><strong>คู่มือการปฏิบัติงานสารบรรณ</strong><small>งานสารบรรณอิเล็กทรอนิกส์และงานสารบรรณภาครัฐ</small></div></div>
+  <div class="actions"><button class="btn menu-btn" id="menuBtn" type="button">☰ เมนู</button><button class="btn" onclick="window.print()" type="button">▤ <span class="print-label">พิมพ์คู่มือ</span></button></div>
+</header>
+<div class="search-wrap"><div class="search-inner"><div class="searchbox"><input id="searchInput" type="search" placeholder="ค้นหาคำสำคัญ เช่น ด่วนที่สุด, อายุการเก็บ, คำลงท้าย, อีเมล..." aria-label="ค้นหาคู่มือ"><span class="search-icon">⌕</span></div><div class="search-count" id="searchCount">ค้นหาได้ทันทีทั้งคู่มือ</div></div></div>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+  <div class="side-label">สารบัญคู่มือ</div>
+  <a class="navlink active" href="#overview"><span>⌂</span>ภาพรวมและคำจำกัดความ</a>
+  <a class="navlink" href="#types"><span>01</span>ชนิดของหนังสือราชการ</a>
+  <a class="navlink" href="#receive"><span>02</span>การรับและส่งหนังสือ</a>
+  <a class="navlink" href="#storage"><span>03</span>เก็บรักษา ยืม และทำลาย</a>
+  <a class="navlink" href="#forms"><span>04</span>ตรา แบบพิมพ์ และซอง</a>
+  <a class="navlink" href="#electronic"><span>05</span>สารบรรณอิเล็กทรอนิกส์</a>
+  <div class="side-label">ภาคผนวกใช้งาน</div>
+  <a class="navlink" href="#salutation"><span>ก</span>คำขึ้นต้นและคำลงท้าย</a>
+  <a class="navlink" href="#signature"><span>ข</span>การลงชื่อและตำแหน่ง</a>
+  <a class="navlink" href="#templates"><span>ค</span>ตัวอย่างแบบหนังสือ</a>
+  <a class="navlink" href="#checklist"><span>✓</span>Checklist ก่อนส่งหนังสือ</a>
+</aside>
+<main id="mainContent">
+<section class="hero" id="overview">
+ <div class="eyebrow">OFFICIAL DOCUMENT MANAGEMENT GUIDE</div>
+ <h1>คู่มือการปฏิบัติงานสารบรรณอิเล็กทรอนิกส์<br>และงานสารบรรณภาครัฐ</h1>
+ <p>แนวทางสำหรับเจ้าหน้าที่ผู้ปฏิบัติงาน ตั้งแต่การจัดทำ รับ ส่ง เก็บรักษา ยืม และทำลายหนังสือราชการ พร้อมหลักเกณฑ์การใช้ระบบสารบรรณอิเล็กทรอนิกส์</p>
+ <div class="hero-meta"><span class="pill">ระเบียบ พ.ศ. 2526</span><span class="pill">ฉบับที่ 2 พ.ศ. 2548</span><span class="pill">ฉบับที่ 3 พ.ศ. 2560</span><span class="pill">ฉบับที่ 4 พ.ศ. 2564</span></div>
+</section>
+
+<section class="section searchable" id="overview-def">
+ <div class="section-head"><div class="section-num">⌂</div><div><h2>ภาพรวมและคำจำกัดความ</h2><p class="lead">อ้างอิงข้อ 6 และข้อ 9 ของระเบียบ</p></div></div>
+ <div class="grid3">
+  <div class="info-card"><h3>งานสารบรรณ</h3><p>งานที่เกี่ยวกับการบริหารงานเอกสาร เริ่มตั้งแต่การจัดทำ การรับ การส่ง การเก็บรักษา การยืม จนถึงการทำลาย</p></div>
+  <div class="info-card"><h3>หนังสือราชการ</h3><p>เอกสารที่เป็นหลักฐานในราชการ เช่น หนังสือติดต่อระหว่างส่วนราชการ หนังสือถึงบุคคลภายนอก เอกสารที่จัดทำขึ้นตามกฎหมาย และข้อมูลที่ได้รับจากระบบสารบรรณอิเล็กทรอนิกส์</p></div>
+  <div class="info-card"><h3>ระบบสารบรรณอิเล็กทรอนิกส์</h3><p>การรับส่งและเก็บรักษาข้อมูลข่าวสารหรือหนังสือผ่านระบบสื่อสารอิเล็กทรอนิกส์ รวมถึงอีเมลของส่วนราชการหรือที่จัดให้เจ้าหน้าที่ และระบบอื่นที่หัวหน้าส่วนราชการกำหนด</p></div>
+ </div>
+ <div class="callout blue"><strong>หลักคิดสำคัญ:</strong> งานสารบรรณเป็นวงจรชีวิตของเอกสารราชการ ไม่ใช่เฉพาะการรับ–ส่งหนังสือเท่านั้น ทุกขั้นตอนต้องมีหลักฐาน ตรวจสอบย้อนหลังได้ และรักษาความมั่นคงปลอดภัยของข้อมูล</div>
+ <h3>เอกสารที่ถือเป็นหนังสือราชการ (ข้อ 9)</h3>
+ <ol><li>หนังสือที่มีไปมาระหว่างส่วนราชการ</li><li>หนังสือที่ส่วนราชการมีไปถึงหน่วยงานอื่นที่มิใช่ส่วนราชการหรือบุคคลภายนอก</li><li>หนังสือที่หน่วยงานอื่นหรือบุคคลภายนอกมีมาถึงส่วนราชการ</li><li>เอกสารที่ทางราชการจัดทำขึ้นเพื่อเป็นหลักฐานในราชการ</li><li>เอกสารที่จัดทำขึ้นตามกฎหมาย ระเบียบ หรือข้อบังคับ</li><li>ข้อมูลข่าวสารหรือหนังสือที่ได้รับจากระบบสารบรรณอิเล็กทรอนิกส์</li></ol>
+</section>
+
+<section class="section searchable" id="types">
+ <div class="section-head"><div class="section-num">01</div><div><h2>หมวด 1 ชนิดของหนังสือราชการ</h2><p class="lead">ข้อ 10 กำหนดหนังสือราชการไว้ 6 ชนิด</p></div></div>
+ <div class="grid2">
+  <div class="info-card"><h3>1. หนังสือภายนอก</h3><p>หนังสือติดต่อราชการที่เป็นแบบพิธี ใช้กระดาษตราครุฑ ติดต่อระหว่างส่วนราชการ หรือมีถึงหน่วยงานอื่น/บุคคลภายนอก จัดทำตามแบบที่ 1</p><p class="small muted">องค์ประกอบ: ที่, ส่วนราชการเจ้าของหนังสือ, วันเดือนปี, เรื่อง, คำขึ้นต้น, อ้างถึง, สิ่งที่ส่งมาด้วย, ข้อความ, คำลงท้าย, ลงชื่อ, ตำแหน่ง, ส่วนราชการเจ้าของเรื่อง, โทร., สำเนาส่ง</p></div>
+  <div class="info-card"><h3>2. หนังสือภายใน</h3><p>หนังสือติดต่อภายในกระทรวง ทบวง กรม หรือจังหวัดเดียวกัน มีแบบพิธีน้อยกว่าหนังสือภายนอก ใช้กระดาษบันทึกข้อความ จัดทำตามแบบที่ 2</p><p class="small muted">องค์ประกอบ: ส่วนราชการ, ที่, วันที่, เรื่อง, คำขึ้นต้น, ข้อความ, ลงชื่อและตำแหน่ง</p></div>
+  <div class="info-card"><h3>3. หนังสือประทับตรา</h3><p>ใช้ตราชื่อส่วนราชการแทนการลงชื่อหัวหน้าส่วนราชการระดับกรมขึ้นไป ใช้เฉพาะเรื่องไม่สำคัญตามข้อ 13 เช่น ขอรายละเอียดเพิ่มเติม ส่งสำเนา ตอบรับทราบที่ไม่เกี่ยวกับเรื่องสำคัญ/การเงิน แจ้งผลงาน และเตือนเรื่องค้าง</p><p class="small muted">ใช้กระดาษตราครุฑ ประทับตราด้วยหมึกแดง และผู้รับผิดชอบลงลายมือชื่อย่อกำกับตรา</p></div>
+  <div class="info-card"><h3>4. หนังสือสั่งการ</h3><p>ประกอบด้วย <strong>คำสั่ง ระเบียบ และข้อบังคับ</strong></p><ul><li><strong>คำสั่ง:</strong> ข้อความที่ผู้มีอำนาจสั่งการให้ปฏิบัติโดยชอบด้วยกฎหมาย</li><li><strong>ระเบียบ:</strong> ข้อความที่ผู้มีอำนาจวางไว้เป็นหลักปฏิบัติงานเป็นประจำ</li><li><strong>ข้อบังคับ:</strong> ข้อความที่ผู้มีอำนาจกำหนดให้ใช้โดยอาศัยอำนาจกฎหมาย</li></ul></div>
+  <div class="info-card"><h3>5. หนังสือประชาสัมพันธ์</h3><p>ประกอบด้วย <strong>ประกาศ แถลงการณ์ และข่าว</strong></p><ul><li><strong>ประกาศ:</strong> แจ้งให้ทราบหรือแนะแนวทางปฏิบัติ</li><li><strong>แถลงการณ์:</strong> ทำความเข้าใจเกี่ยวกับกิจการหรือเหตุการณ์ให้ทราบชัดเจนโดยทั่วกัน</li><li><strong>ข่าว:</strong> ข้อความที่ทางราชการเห็นสมควรเผยแพร่ให้ทราบ</li></ul></div>
+  <div class="info-card"><h3>6. หนังสือที่เจ้าหน้าที่ทำขึ้นหรือรับไว้เป็นหลักฐาน</h3><p>ประกอบด้วย <strong>หนังสือรับรอง รายงานการประชุม บันทึก และหนังสืออื่น</strong></p><ul><li><strong>หนังสือรับรอง:</strong> รับรองข้อเท็จจริงแก่บุคคล/หน่วยงาน</li><li><strong>รายงานการประชุม:</strong> บันทึกความคิดเห็น ผู้เข้าประชุม มติ และการดำเนินการ</li><li><strong>บันทึก:</strong> ข้อความเสนอผู้บังคับบัญชา/ติดต่อภายใน หรือบันทึกเหตุการณ์</li><li><strong>หนังสืออื่น:</strong> เอกสารที่เกิดจากการปฏิบัติงานหรือรับไว้เป็นหลักฐาน</li></ul></div>
+ </div>
+ <h3>การจัดทำหนังสือภายนอก: รายละเอียดช่องสำคัญ (ข้อ 11)</h3>
+ <table><thead><tr><th>รายการ</th><th>แนวทางกรอก</th></tr></thead><tbody>
+ <tr><td>ที่</td><td>รหัสตัวพยัญชนะและเลขประจำเจ้าของเรื่อง ทับเลขทะเบียนหนังสือส่ง</td></tr>
+ <tr><td>ส่วนราชการเจ้าของหนังสือ</td><td>ชื่อส่วนราชการ/สถานที่ราชการ/คณะกรรมการ และโดยปกติระบุที่ตั้ง</td></tr>
+ <tr><td>วัน เดือน ปี</td><td>ตัวเลขวันที่ ชื่อเต็มเดือน และปีพุทธศักราช</td></tr>
+ <tr><td>เรื่อง</td><td>เรื่องย่อที่สั้นที่สุดและสื่อใจความ หากเป็นหนังสือต่อเนื่องโดยปกติใช้เรื่องเดิม</td></tr>
+ <tr><td>คำขึ้นต้น/คำลงท้าย</td><td>เลือกตามฐานะผู้รับตามภาคผนวก 2 แล้วระบุตำแหน่งหรือชื่อบุคคล</td></tr>
+ <tr><td>อ้างถึง</td><td>อ้างหนังสือที่ผู้รับเคยได้รับมาก่อน โดยปกติอ้างฉบับสุดท้ายที่ติดต่อกัน</td></tr>
+ <tr><td>สิ่งที่ส่งมาด้วย</td><td>ระบุชื่อเอกสาร/สิ่งของที่ส่งไปพร้อมกัน หากส่งต่างทางให้แจ้งวิธีส่ง</td></tr>
+ <tr><td>ข้อความ</td><td>สาระสำคัญชัดเจน เข้าใจง่าย หากมีหลายประเด็นให้แยกเป็นข้อ</td></tr>
+ <tr><td>ลงชื่อ/ตำแหน่ง</td><td>ลายมือชื่อ พิมพ์ชื่อเต็มใต้ลายมือชื่อ และระบุตำแหน่งตามภาคผนวก 3</td></tr>
+ <tr><td>ส่วนราชการเจ้าของเรื่อง/โทร.</td><td>ระบุหน่วยงานเจ้าของเรื่องและหมายเลขโทรศัพท์/ต่อ (ถ้ามี)</td></tr>
+ </tbody></table>
+ <h3>ชั้นความเร็วของหนังสือ (ข้อ 28)</h3>
+ <table><thead><tr><th>ชั้นความเร็ว</th><th>ความหมายและแนวปฏิบัติ</th></tr></thead><tbody>
+ <tr><td><strong>ด่วนที่สุด</strong></td><td>ให้เจ้าหน้าที่ปฏิบัติทันทีที่ได้รับหนังสือ</td></tr>
+ <tr><td><strong>ด่วนมาก</strong></td><td>ให้เจ้าหน้าที่ปฏิบัติโดยเร็ว</td></tr>
+ <tr><td><strong>ด่วน</strong></td><td>ให้เจ้าหน้าที่ปฏิบัติเร็วกว่าปกติเท่าที่จะทำได้</td></tr>
+ </tbody></table>
+ <div class="callout red"><strong>ระวัง:</strong> “ด่วนภายใน” ไม่ใช่ชื่อชั้นความเร็ว 3 ระดับตามข้อ 28 หากต้องกำหนดกำหนดเวลาภายใน เช่น “ขอให้ดำเนินการภายในวันที่...” ให้ระบุเป็นกำหนดเวลาในเนื้อหาหนังสือหรือแนวทางปฏิบัติของหน่วยงาน ไม่ใช้แทนชั้นความเร็วตามระเบียบ</div>
+</section>
+
+<section class="section searchable" id="receive">
+ <div class="section-head"><div class="section-num">02</div><div><h2>หมวด 2 การรับและส่งหนังสือ</h2><p class="lead">ขั้นตอนปฏิบัติตามหมวด 2 และข้อ 35–49</p></div></div>
+ <h3>กระบวนการรับหนังสือ (ข้อ 35–40)</h3>
+ <ol class="steps">
+ <li><strong>รับหนังสือจากภายนอก</strong><br>เจ้าหน้าที่หน่วยงานสารบรรณกลางรับหนังสือ ตรวจสอบช่องทางและผู้รับผิดชอบ หากเป็นหนังสือชั้นลับ/ลับมาก ให้ผู้ได้รับแต่งตั้งให้เข้าถึงเอกสารลับเป็นผู้รับผ่านระบบรักษาความปลอดภัยตามระเบียบความลับของทางราชการ</li>
+ <li><strong>ตรวจสอบและจัดลำดับความเร่งด่วน</strong><br>ตรวจซอง เอกสาร สิ่งที่ส่งมาด้วย และจัดลำดับความสำคัญ/ความเร่งด่วน หากไม่ถูกต้องให้ติดต่อเจ้าของเรื่องหรือบันทึกข้อบกพร่องไว้</li>
+ <li><strong>ประทับตรารับหนังสือ</strong><br>ประทับตรารับตามแบบที่ 12 ที่มุมบนด้านขวาของหนังสือ ระบุเลขรับ วันที่ และเวลา</li>
+ <li><strong>ลงทะเบียนหนังสือรับ</strong><br>ลงทะเบียนตามแบบที่ 13 เลขทะเบียนรับเรียงต่อเนื่องตลอดปีปฏิทิน และต้องตรงกับเลขที่ในตรารับ</li>
+ <li><strong>เสนอผู้เกี่ยวข้อง/ส่งต่อเจ้าของเรื่อง</strong><br>บันทึกการปฏิบัติในทะเบียนและส่งให้หน่วยงานหรือผู้รับผิดชอบตามสายงาน พร้อมติดตามสถานะ</li>
+ </ol>
+ <div class="info-card"><h4>ตัวอย่างตรารับหนังสือ (แบบที่ 12)</h4><div class="doc-sample" style="max-width:360px;text-align:center"><strong>ชื่อส่วนราชการ</strong><br>เลขรับ <span class="blank"></span><br>วันที่ <span class="blank"></span><br>เวลา <span class="blank"></span></div></div>
+ <h3>รายการในทะเบียนหนังสือรับ (ข้อ 38)</h3>
+ <table><thead><tr><th>ช่อง</th><th>ข้อมูลที่ต้องลง</th></tr></thead><tbody><tr><td>ทะเบียน/เลขทะเบียนรับ</td><td>วันที่ลงทะเบียนและเลขลำดับต่อเนื่องตลอดปีปฏิทิน</td></tr><tr><td>ที่ / ลงวันที่</td><td>เลขที่หนังสือและวันที่ของหนังสือที่รับ</td></tr><tr><td>จาก / ถึง</td><td>ตำแหน่ง ชื่อส่วนราชการ หรือชื่อบุคคลต้นทางและผู้รับ</td></tr><tr><td>เรื่อง</td><td>ชื่อเรื่อง หากไม่มีให้สรุปเรื่องย่อ</td></tr><tr><td>การปฏิบัติ / หมายเหตุ</td><td>บันทึกการดำเนินการและข้อความอื่นที่จำเป็น</td></tr></tbody></table>
+ <h3>กระบวนการส่งหนังสือ (ข้อ 41–49)</h3>
+ <ol class="steps">
+ <li><strong>ตรวจความถูกต้องของหนังสือ</strong> ตรวจผู้ลงนาม อำนาจลงนาม เลขที่หนังสือ วันที่ เอกสารแนบ และที่อยู่ผู้รับ</li>
+ <li><strong>ลงทะเบียนหนังสือส่ง</strong> ลงรายการในทะเบียนหนังสือส่งตามแบบที่ 14 เรียงลำดับตามวันเวลาที่ส่ง และให้เลขที่บนหนังสือตรงกับทะเบียน</li>
+ <li><strong>ตรวจเอกสารก่อนบรรจุซอง</strong> หน่วยงานสารบรรณกลางตรวจความเรียบร้อยของหนังสือและสิ่งที่ส่งมาด้วย แล้วจึงปิดผนึก</li>
+ <li><strong>นำส่งและขอหลักฐานรับ</strong> ส่งทางไปรษณีย์หรือส่งโดยเจ้าหน้าที่ หากส่งถึงมือให้ผู้รับลงชื่อในสมุดส่งหรือใบรับหนังสือ</li>
+ <li><strong>เก็บหลักฐาน</strong> หากใช้ใบรับให้นำใบรับมาติดไว้ที่สำเนาคู่ฉบับ และบันทึกการส่ง/การตอบหนังสือไว้ตรวจสอบ</li>
+ </ol>
+ <div class="grid2"><div class="info-card"><h4>สมุดส่งหนังสือ (แบบที่ 16)</h4><p>ขนาด A5 พิมพ์สองหน้า ใช้ลงรายละเอียดหนังสือที่นำส่ง ได้แก่ เลขทะเบียน จาก ถึง หน่วยรับ ผู้รับ วันและเวลา และหมายเหตุ</p></div><div class="info-card"><h4>ใบรับหนังสือ (แบบที่ 17)</h4><p>ขนาด A8 พิมพ์หน้าเดียว แนบไปกับหนังสือเพื่อให้ผู้รับลงชื่อรับ แล้วส่งใบรับกลับมาเป็นหลักฐาน</p></div></div>
+ <div class="callout blue"><strong>การส่งทางระบบอิเล็กทรอนิกส์:</strong> ผู้ส่งต้องตรวจสอบผลการส่งทุกครั้ง และผู้รับแจ้งตอบรับเพื่อยืนยันว่าได้รับหนังสือแล้ว เมื่อได้รับการตอบรับแล้วไม่ต้องส่งหนังสือเป็นเอกสารตามไปอีก เว้นแต่มีเหตุหรือข้อกำหนดเฉพาะ</div>
+</section>
+
+<section class="section searchable" id="storage">
+ <div class="section-head"><div class="section-num">03</div><div><h2>หมวด 3 การเก็บรักษา ยืม และทำลายหนังสือ</h2><p class="lead">ข้อ 50–70 และข้อกำหนดเรื่องหนังสืออิเล็กทรอนิกส์</p></div></div>
+ <h3>อายุการเก็บรักษาหนังสือ (ข้อ 57)</h3>
+ <table><thead><tr><th>ระยะเวลา</th><th>ประเภทหนังสือ/หลักเกณฑ์</th><th>หมายเหตุ</th></tr></thead><tbody>
+ <tr><td><strong>ตลอดไป</strong></td><td>หนังสือที่มีคุณค่าทางประวัติศาสตร์ทุกสาขาวิชา และมีคุณค่าต่อการศึกษาค้นคว้าวิจัย หรือที่สำนักหอจดหมายเหตุแห่งชาติกำหนด</td><td>เป็นหลักฐานสำคัญทางประวัติศาสตร์</td></tr>
+ <tr><td><strong>ไม่น้อยกว่า 10 ปี</strong></td><td>หลักทั่วไปของหนังสือราชการ</td><td>เว้นแต่เข้าข้อยกเว้นตามระเบียบหรือกฎหมายเฉพาะ</td></tr>
+ <tr><td><strong>ไม่น้อยกว่า 5 ปี</strong></td><td>คู่สำเนาที่ปฏิบัติงานเสร็จแล้วและมีต้นเรื่องค้นได้จากที่อื่น; เอกสารการเงินบางประเภทเมื่อ สตง. ตรวจสอบแล้วไม่มีปัญหาและไม่จำเป็นต้องใช้ต่อ</td><td>การลดอายุเอกสารการเงินต้องเป็นไปตามเงื่อนไขและความตกลงกับกระทรวงการคลัง</td></tr>
+ <tr><td><strong>ไม่น้อยกว่า 1 ปี</strong></td><td>เรื่องธรรมดาสามัญ ไม่มีความสำคัญ และเกิดขึ้นเป็นประจำ เมื่อดำเนินการเสร็จแล้ว</td><td>ต้องพิจารณาว่าไม่มีเหตุจำเป็นต้องใช้อ้างอิงอีก</td></tr>
+ <tr><td><strong>ตามกฎหมาย/ระเบียบเฉพาะ</strong></td><td>หนังสือลับ สำนวนคดี สำนวนสอบสวน หรือเอกสารที่มีกฎหมายกำหนดเป็นพิเศษ</td><td>ใช้หลักเกณฑ์เฉพาะนั้น</td></tr>
+ </tbody></table>
+ <div class="callout red"><strong>ข้อควรจำเรื่อง 20 ปี:</strong> ข้อ 58 กำหนดให้ส่งมอบหนังสือที่มีอายุครบ 20 ปีนับแต่วันที่จัดทำ ให้สำนักหอจดหมายเหตุแห่งชาติภายในวันที่ 31 มกราคมของปีถัดไป (มีข้อยกเว้นและกรณีขอเก็บไว้เอง) ตัวเลข 20 ปีจึงเป็นเกณฑ์ส่งมอบ ไม่ใช่อายุเก็บทั่วไป และไม่ควรนำไปแทนหลัก 10 ปีในข้อ 57</div>
+ <h3>การจัดเก็บและดูแลหนังสือ</h3>
+ <ul><li>เมื่อส่งหนังสือเก็บ ให้จัดทำบัญชีหนังสือส่งเก็บและทะเบียนหนังสือเก็บตามแบบที่กำหนด</li><li>ประทับตรากำหนดเก็บที่มุมล่างด้านขวาของกระดาษแผ่นแรก พร้อมลงชื่อย่อกำกับ</li><li>หนังสือเก็บตลอดไปประทับคำว่า <strong>“ห้ามทำลาย”</strong> ด้วยหมึกสีแดง</li><li>หนังสือที่มีกำหนดเวลา ประทับคำว่า <strong>“เก็บถึง พ.ศ. ....”</strong> ด้วยหมึกสีน้ำเงิน</li><li>รักษาสภาพหนังสือให้ใช้ราชการได้ หากชำรุดให้ซ่อม หากสูญหายให้หาสำเนาแทนและรายงานผู้บังคับบัญชา</li></ul>
+ <h3>การยืมหนังสือ (ข้อ 62–65)</h3>
+ <ol><li>ผู้ยืมแจ้งวัตถุประสงค์ว่าจะนำหนังสือไปใช้ในราชการใด</li><li>ทำหลักฐานการยืม ลงชื่อผู้รับเรื่องในบัตรยืมหนังสือ และเก็บบัตรแทนที่หนังสือที่ยืมไป</li><li>รวบรวมหลักฐานการยืมเรียงตามวันเดือนปีเพื่อติดตามทวงถาม</li><li>เมื่อคืน ให้ผู้ส่งคืนลงชื่อและระบุวันที่คืนในบัตรยืม</li></ol>
+ <table><thead><tr><th>ลักษณะการยืม</th><th>ผู้ยืมและผู้อนุญาต</th></tr></thead><tbody><tr><td>ยืมระหว่างส่วนราชการ</td><td>หัวหน้าส่วนราชการระดับกองขึ้นไป หรือผู้ได้รับมอบหมาย</td></tr><tr><td>ยืมภายในส่วนราชการเดียวกัน</td><td>หัวหน้าส่วนราชการระดับแผนกขึ้นไป หรือผู้ได้รับมอบหมาย</td></tr><tr><td>บุคคลภายนอก</td><td>ห้ามยืมออกไป เว้นแต่ให้ดูหรือคัดลอก โดยได้รับอนุญาตจากหัวหน้าส่วนราชการระดับกองขึ้นไปหรือผู้ได้รับมอบหมาย</td></tr></tbody></table>
+ <h3>การทำลายหนังสือ (ข้อ 66–70)</h3>
+ <ol class="steps"><li>ภายใน 60 วันหลังวันสิ้นปีปฏิทิน เจ้าหน้าที่สำรวจหนังสือที่ครบกำหนดอายุการเก็บ</li><li>จัดทำบัญชีหนังสือขอทำลายตามแบบที่ 25 เสนอหัวหน้าส่วนราชการระดับกรม</li><li>หัวหน้าส่วนราชการระดับกรมแต่งตั้งคณะกรรมการทำลายหนังสือ มีประธานและกรรมการอย่างน้อย 2 คน</li><li>คณะกรรมการพิจารณารายการ หากไม่ควรทำลายให้เสนอขยายเวลา หากควรทำลายให้ทำเครื่องหมายในบัญชีและรายงานผล</li><li>หัวหน้าส่วนราชการระดับกรมพิจารณาสั่งการ และส่งบัญชีให้สำนักหอจดหมายเหตุแห่งชาติพิจารณาตามหลักเกณฑ์</li><li>เมื่อได้รับความเห็นชอบ ให้ควบคุมการทำลายด้วยการเผาหรือวิธีอื่นที่ทำให้ไม่สามารถอ่านข้อความได้ และทำบันทึกผลเสนอผู้มีอำนาจ</li></ol>
+</section>
+
+<section class="section searchable" id="forms">
+ <div class="section-head"><div class="section-num">04</div><div><h2>หมวด 4 มาตรฐานตรา แบบพิมพ์ และซอง</h2><p class="lead">ข้อ 71–78 และแบบพิมพ์ท้ายระเบียบ</p></div></div>
+ <h3>ขนาดตราครุฑ (ข้อ 71)</h3>
+ <div class="grid2"><div class="info-card"><h3>ครุฑสูง 3 เซนติเมตร</h3><p>ใช้กับแบบพิมพ์หนังสือภายนอกและแบบพิมพ์ที่กำหนดให้ใช้ตราครุฑขนาดมาตรฐานใหญ่</p></div><div class="info-card"><h3>ครุฑสูง 1.5 เซนติเมตร</h3><p>ใช้กับแบบพิมพ์ที่ระเบียบกำหนดให้ใช้ตราครุฑขนาดเล็ก เช่น แบบบันทึกข้อความตามหลักเกณฑ์</p></div></div>
+ <h3>ตราชื่อส่วนราชการและตรากำหนดเก็บ (ข้อ 72–73)</h3>
+ <ul><li>ตราชื่อส่วนราชการเป็นตราวงกลมซ้อนกัน มีชื่อส่วนราชการอยู่ภายใน ใช้ตามแบบท้ายระเบียบ และประทับด้วยหมึกสีแดง</li><li>ตรากำหนดเก็บใช้ระบุระยะเวลาเก็บหรือคำว่า “ห้ามทำลาย” ตามหลักเกณฑ์การเก็บหนังสือ</li></ul>
+ <h3>ขนาดกระดาษและซองที่ใช้เป็นมาตรฐาน</h3>
+ <table><thead><tr><th>รายการ</th><th>ขนาดโดยประมาณ</th><th>การใช้งาน</th></tr></thead><tbody>
+ <tr><td>กระดาษ A4</td><td>210 × 297 มม.</td><td>หนังสือราชการทั่วไป ทะเบียนและบัญชีหลายประเภท</td></tr>
+ <tr><td>กระดาษ A5</td><td>148 × 210 มม.</td><td>สมุดส่งหนังสือ (แบบที่ 16)</td></tr>
+ <tr><td>กระดาษ A8</td><td>52 × 74 มม.</td><td>ใบรับหนังสือ (แบบที่ 17)</td></tr>
+ <tr><td>ซอง C4</td><td>229 × 324 มม.</td><td>บรรจุกระดาษ A4 โดยไม่พับ</td></tr>
+ <tr><td>ซอง C5</td><td>162 × 229 มม.</td><td>บรรจุกระดาษ A4 พับครึ่ง</td></tr>
+ <tr><td>ซอง DL</td><td>110 × 220 มม.</td><td>บรรจุกระดาษ A4 พับสาม</td></tr>
+ </tbody></table>
+ <div class="callout">หมายเหตุ: ขนาดกระดาษ/ซองในตารางเป็นขนาดมาตรฐาน ISO ที่ใช้ประกอบการเลือกวัสดุ ส่วนการเลือกแบบพิมพ์และการวางตราครุฑให้ยึดแบบท้ายระเบียบและข้อกำหนดของหน่วยงานเป็นหลัก</div>
+ <h3>แบบพิมพ์สำคัญท้ายระเบียบ</h3>
+ <p>แบบที่ 1 หนังสือภายนอก · แบบที่ 2 หนังสือภายใน · แบบที่ 3 หนังสือประทับตรา · แบบที่ 4 คำสั่ง · แบบที่ 5 ระเบียบ · แบบที่ 6 ข้อบังคับ · แบบที่ 7 ประกาศ · แบบที่ 8 แถลงการณ์ · แบบที่ 9 ข่าว · แบบที่ 10 หนังสือรับรอง · แบบที่ 11 รายงานการประชุม · แบบที่ 12 ตรารับหนังสือ · แบบที่ 13 ทะเบียนรับ · แบบที่ 14 ทะเบียนส่ง · แบบที่ 15 จ่าหน้าซอง · แบบที่ 16 สมุดส่ง · แบบที่ 17 ใบรับ · แบบที่ 24 บัตรยืม · แบบที่ 25 บัญชีขอทำลาย · แบบที่ 26 ครุฑมาตรฐาน · แบบที่ 29 บันทึกข้อความ</p>
+</section>
+
+<section class="section searchable" id="electronic">
+ <div class="section-head"><div class="section-num">05</div><div><h2>หมวด 5 ระบบสารบรรณอิเล็กทรอนิกส์</h2><p class="lead">สาระสำคัญของฉบับที่ 4 พ.ศ. 2564 และภาคผนวกที่เกี่ยวข้อง</p></div></div>
+ <h3>1. ที่อยู่ไปรษณีย์อิเล็กทรอนิกส์กลาง</h3>
+ <ul><li>ส่วนราชการต้องจัดให้มีที่อยู่ไปรษณีย์อิเล็กทรอนิกส์กลางสำหรับรับและส่งหนังสือราชการ หรือระบบกลางตามที่กำหนด</li><li>หน่วยงานในสังกัดอาจมีอีเมลกลางแยกได้เมื่อมีเหตุจำเป็นหรือเพื่อประสิทธิภาพ</li><li>ต้องประกาศเผยแพร่ที่อยู่กลางบนเว็บไซต์ของส่วนราชการ และแจ้งข้อมูลแก่สำนักงานพัฒนารัฐบาลดิจิทัล (องค์การมหาชน) ตามหลักเกณฑ์</li><li>ตัวอย่างรูปแบบที่อยู่ เช่น <span class="kbd">saraban@หน่วยงาน.go.th</span> เป็นเพียงตัวอย่าง ต้องใช้ที่อยู่จริงที่หน่วยงานประกาศไว้</li></ul>
+ <div class="callout red"><strong>ห้ามเดาอีเมล:</strong> ไม่ควรสมมติว่าอีเมลกลางของทุกหน่วยงานคือ <span class="kbd">saraban@...</span> ให้ตรวจสอบจากเว็บไซต์ทางการของส่วนราชการก่อนส่งทุกครั้ง</div>
+ <h3>2. ระบบต้องมีความสามารถพื้นฐาน</h3>
+ <ul><li>แสดงวัน เดือน ปี และเวลาที่รับ–ส่งให้ผู้รับและผู้ส่งตรวจสอบได้</li><li>สืบค้นหนังสือและข้อมูลที่จัดเก็บไว้ได้</li><li>มีระบบสำรองข้อมูล (backup) ที่สามารถกู้คืนข้อมูลเพื่อป้องกันความเสียหายหรือสูญหาย</li><li>ควบคุมสิทธิการเข้าถึงและการรักษาความลับตามกฎหมาย/ระเบียบที่เกี่ยวข้อง</li></ul>
+ <h3>3. การรับหนังสือทางอีเมล</h3>
+ <ol class="steps"><li>เจ้าหน้าที่ที่ได้รับมอบหมายตรวจสอบอีเมลกลางตามรอบเวลาที่หน่วยงานกำหนด</li><li>ตรวจสอบผู้ส่ง หัวเรื่อง ไฟล์แนบ ความครบถ้วน และความปลอดภัยของไฟล์</li><li>ตอบกลับเพื่อยืนยันการได้รับอีเมล โดยข้อความตอบรับเป็นหลักฐานว่าได้รับอีเมลแล้ว (ตัวอย่างข้อความ: “ได้รับอีเมลของท่านแล้ว”)</li><li>สำรองอีเมลในรูปแบบอิเล็กทรอนิกส์ให้เรียกดูภายหลังได้ โดยตั้งชื่อไฟล์ตามหลักเกณฑ์ที่กำหนด</li><li>นำเข้าในระบบสารบรรณอิเล็กทรอนิกส์ หากหน่วยงานไม่มีระบบ ให้พิมพ์ออกเป็นเอกสารและดำเนินการตามระเบียบ</li><li>ส่งต่อเจ้าของเรื่องภายในหน่วยงานตามหลักเกณฑ์และระยะเวลาที่หัวหน้าส่วนราชการกำหนด</li></ol>
+ <h3>4. การส่งหนังสือทางอีเมล</h3>
+ <ol class="steps"><li>เจ้าของเรื่องจัดทำหนังสือ ตรวจสอบผู้มีอำนาจลงนาม และเลขที่หนังสือ</li><li>แปลงหนังสือและสิ่งที่ส่งไปด้วยเป็น PDF ไฟล์เดียว ความละเอียดไม่น้อยกว่า 300 dpi เว้นแต่สิ่งที่ส่งมาด้วยมีหลายหน้า/มีเหตุให้แยกไฟล์</li><li>ตั้งชื่อไฟล์ตามลำดับ: ปี พ.ศ. _ รหัสอักษรโรมันส่วนราชการ _ เลขประจำส่วนราชการเจ้าของเรื่อง _ เลขที่หนังสือส่ง</li><li>ใช้เลขอารบิกและเครื่องหมายขีดล่าง (_) แทนช่องว่าง/อักขระพิเศษที่ไม่อนุญาต</li><li>เจ้าหน้าที่ที่ได้รับมอบหมายลงทะเบียนหนังสือส่ง ตรวจไฟล์ และส่งจากอีเมลกลางของส่วนราชการ</li><li>ตรวจสอบผลการส่ง หากผู้รับตอบกลับว่าได้รับแล้ว ให้ส่งต่ออีเมลตอบรับให้เจ้าของเรื่องทราบ</li></ol>
+ <div class="info-card"><h4>ตัวอย่างการตั้งชื่อไฟล์ตามภาคผนวก</h4><p><span class="kbd">2564_OPM0913_56.pdf</span></p><p class="small muted">ไฟล์สิ่งที่ส่งมาด้วย: <span class="kbd">2564_OPM0913_56_1.pdf</span>, <span class="kbd">2564_OPM0913_56_2.pdf</span></p><p class="small">รูปแบบนี้เป็นตัวอย่างในเอกสารแนบท้าย ต้องใช้รหัสและเลขประจำของหน่วยงานตนเอง</p></div>
+ <h3>5. การตอบรับและหลักฐานการส่ง</h3>
+ <div class="callout green"><strong>หลักปฏิบัติ:</strong> ผู้ส่งตรวจสอบผลการส่งทุกครั้ง ผู้รับแจ้งตอบรับเพื่อยืนยันการได้รับหนังสือ เมื่อได้รับการตอบรับแล้ว ไม่ต้องจัดส่งหนังสือฉบับกระดาษตามไปอีกตามหลักเกณฑ์การติดต่อด้วยระบบสารบรรณอิเล็กทรอนิกส์</div>
+ <h3>6. การสำรองและอายุเก็บหนังสืออิเล็กทรอนิกส์ (ข้อ 89/4–89/5)</h3>
+ <ul><li>ส่วนราชการต้องจัดให้มีระบบสำรองข้อมูลที่สามารถกู้คืนได้ และกำหนดวิธีสำรองให้เหมาะสม</li><li>หนังสืออิเล็กทรอนิกส์โดยปกติให้เก็บไว้ตลอดไป</li><li>หากจำเป็นต้องเพิ่มพื้นที่หรือมีเหตุจำเป็น หัวหน้าส่วนราชการอาจสั่งทำลายหนังสืออิเล็กทรอนิกส์ที่มิใช่เอกสารจดหมายเหตุและเก็บเกิน 10 ปีได้ โดยต้องดำเนินการตามขั้นตอนและหลักเกณฑ์ที่ระเบียบกำหนด</li><li>กรณีสำเนาสำรอง การทำลายมีเงื่อนไขเพิ่มเติม โดยเฉพาะหนังสือที่เก็บเกิน 20 ปีและได้ส่งมอบตามข้อ 58 แล้ว</li></ul>
+ <div class="callout red"><strong>ข้อควรระวัง:</strong> ห้ามลบอีเมลหรือไฟล์ราชการเองเพียงเพราะหมดความจำเป็นใช้งาน ต้องตรวจสอบอายุเก็บ ประเภทเอกสาร การเป็นเอกสารจดหมายเหตุ และคำสั่งผู้มีอำนาจก่อนทุกครั้ง</div>
+</section>
+
+<section class="section searchable" id="salutation">
+ <div class="section-head"><div class="section-num">ก</div><div><h2>ภาคผนวก 2: คำขึ้นต้น สรรพนาม และคำลงท้าย</h2><p class="lead">ตารางสรุปเพื่อช่วยเลือกถ้อยคำให้เหมาะกับฐานะผู้รับ</p></div></div>
+ <div class="callout blue">ตารางนี้เป็นแนวสรุปการใช้งานทั่วไป การเลือกคำต้องตรวจฐานะและตำแหน่งผู้รับให้ตรงกับตารางภาคผนวก 2 ท้ายระเบียบฉบับทางการ โดยเฉพาะผู้ดำรงตำแหน่งพิเศษ/พระบรมวงศานุวงศ์</div>
+ <table><thead><tr><th>ผู้รับ/ฐานะ</th><th>คำขึ้นต้น</th><th>สรรพนามผู้ส่ง</th><th>คำลงท้าย</th></tr></thead><tbody>
+ <tr><td>บุคคลทั่วไป / ผู้ดำรงตำแหน่งราชการทั่วไป</td><td>เรียน</td><td>ข้าพเจ้า / ผม / ดิฉัน (ตามความเหมาะสมของผู้ลงนาม)</td><td>ขอแสดงความนับถือ</td></tr>
+ <tr><td>ประธานองคมนตรี / นายกรัฐมนตรี / ประธานรัฐสภา / ประธานศาลสูงสุด และตำแหน่งตามตารางที่กำหนด</td><td>กราบเรียน</td><td>ข้าพเจ้า</td><td>ขอแสดงความนับถืออย่างยิ่ง</td></tr>
+ <tr><td>พระภิกษุสงฆ์ (กรณีหนังสือกราบนมัสการ)</td><td>นมัสการ</td><td>ข้าพเจ้า</td><td>ขอนมัสการด้วยความเคารพ</td></tr>
+ <tr><td>ผู้รับที่เป็นหน่วยงาน/ตำแหน่งโดยไม่ระบุชื่อบุคคล</td><td>เรียน (ระบุตำแหน่ง)</td><td>ข้าพเจ้า / หน่วยงานผู้ส่ง</td><td>ขอแสดงความนับถือ</td></tr>
+ </tbody></table>
+ <p class="small muted">หมายเหตุ: การใช้คำขึ้นต้นและคำลงท้ายเฉพาะฐานันดรศักดิ์/ตำแหน่งระดับสูงมีรายละเอียดมากกว่าตารางย่อข้างต้น ให้เปิดภาคผนวก 2 ในระเบียบฉบับเต็มเพื่อตรวจสอบก่อนออกหนังสือจริง</p>
+</section>
+
+<section class="section searchable" id="signature">
+ <div class="section-head"><div class="section-num">ข</div><div><h2>ภาคผนวก 3: การลงชื่อและตำแหน่ง</h2><p class="lead">หลักการแสดงฐานะผู้ลงนามและการใช้อำนาจแทน</p></div></div>
+ <table><thead><tr><th>กรณี</th><th>แนวทางการลงชื่อ/ตำแหน่ง</th><th>ข้อควรตรวจ</th></tr></thead><tbody>
+ <tr><td>ผู้ดำรงตำแหน่งลงนามเอง</td><td>ลงลายมือชื่อ พิมพ์ชื่อเต็มในวงเล็บใต้ลายมือชื่อ และลงตำแหน่งของตน</td><td>ชื่อตำแหน่งต้องตรงกับตำแหน่งที่ดำรงอยู่</td></tr>
+ <tr><td>รักษาราชการแทน</td><td>ผู้ได้รับแต่งตั้งให้รักษาราชการแทนลงชื่อ และแสดงตำแหน่งตามที่ได้รับแต่งตั้งให้รักษาราชการแทน</td><td>ตรวจคำสั่งแต่งตั้งและช่วงเวลาที่มีผล</td></tr>
+ <tr><td>ปฏิบัติราชการแทน</td><td>ผู้ได้รับมอบอำนาจ/ได้รับมอบหมายให้ปฏิบัติราชการแทนลงชื่อ โดยระบุฐานะการปฏิบัติราชการแทนตามหลักเกณฑ์</td><td>ตรวจคำสั่งมอบอำนาจ ขอบเขต และเรื่องที่มอบ</td></tr>
+ <tr><td>ปฏิบัติหน้าที่แทน</td><td>ใช้เมื่อมีฐานอำนาจ/คำสั่งให้ปฏิบัติหน้าที่แทน และแสดงข้อความกำกับตามที่กฎหมายหรือคำสั่งกำหนด</td><td>อย่าสับสนกับรักษาราชการแทนหรือปฏิบัติราชการแทน</td></tr>
+ </tbody></table>
+ <div class="callout red"><strong>หลักฐานอำนาจลงนาม:</strong> ก่อนเสนอหนังสือให้ตรวจคำสั่งแต่งตั้ง/มอบอำนาจและขอบเขตอำนาจทุกครั้ง คู่มือนี้ไม่ใช้แทนกฎหมายจัดตั้งหน่วยงาน กฎหมายบริหารราชการ หรือคำสั่งมอบอำนาจเฉพาะเรื่อง</div>
+ <p>การพิมพ์ชื่อเต็มใต้ลายมือชื่อเป็นองค์ประกอบสำคัญของหนังสือราชการ โดยชื่อและตำแหน่งต้องอ่านได้ชัดเจน ไม่ใช้ชื่อเล่นหรือคำย่อที่ทำให้ระบุตัวผู้ลงนามไม่ได้</p>
+</section>
+
+<section class="section searchable" id="templates">
+ <div class="section-head"><div class="section-num">ค</div><div><h2>ภาคผนวก: ตัวอย่างโครงสร้างแบบฟอร์มหนังสือราชการ</h2><p class="lead">ตัวอย่างเพื่อแสดงตำแหน่งองค์ประกอบ ไม่ใช่แบบพิมพ์ต้นฉบับสำหรับใช้แทนแบบท้ายระเบียบ</p></div></div>
+ <h3>ตัวอย่างที่ 1 หนังสือภายนอก (แบบที่ 1)</h3>
+ <div class="doc-sample">
+  <div class="center"><strong>ตราครุฑ</strong><br><span class="small">[วางตราครุฑสูง 3 ซม. ตามแบบมาตรฐาน]</span></div>
+  <div class="right">ที่ [รหัสส่วนราชการ/เลขทะเบียนส่ง]<br>ส่วนราชการเจ้าของหนังสือ<br>ที่ตั้งส่วนราชการ</div>
+  <div class="doc-line">วันที่ [วัน เดือน ปี พ.ศ.]</div>
+  <div class="doc-line"><strong>เรื่อง</strong> [ชื่อเรื่องโดยสรุป]</div>
+  <div class="doc-line"><strong>เรียน</strong> [ตำแหน่งหรือชื่อผู้รับ]</div>
+  <div class="doc-line"><strong>อ้างถึง</strong> [หนังสือเดิม (ถ้ามี)]</div>
+  <div class="doc-line"><strong>สิ่งที่ส่งมาด้วย</strong> [รายการเอกสารแนบ (ถ้ามี)]</div>
+  <p class="indent">[ย่อหน้าแรก: เหตุที่มีหนังสือถึงผู้รับ/ความเป็นมา]</p>
+  <p class="indent">[ย่อหน้าถัดไป: รายละเอียด ข้อเท็จจริง ข้อพิจารณา และสิ่งที่ประสงค์ให้ดำเนินการ]</p>
+  <p class="indent">[ย่อหน้าสุดท้าย: สรุปคำขอ/กำหนดเวลา/การประสานงาน]</p>
+  <div class="right">ขอแสดงความนับถือ<br><br><br>([ชื่อ-นามสกุล])<br>[ตำแหน่งผู้ลงนาม]</div>
+  <div class="doc-line small">ส่วนราชการเจ้าของเรื่อง โทร. [หมายเลขโทรศัพท์]</div><div class="doc-line small">สำเนาส่ง [ถ้ามี]</div>
+ </div>
+ <h3>ตัวอย่างที่ 2 บันทึกข้อความ (แบบที่ 29)</h3>
+ <div class="doc-sample">
+  <div class="center"><strong>บันทึกข้อความ</strong></div>
+  <div class="doc-line"><strong>ส่วนราชการ</strong> [ชื่อหน่วยงาน/กลุ่มงาน/โทรศัพท์]</div>
+  <div class="doc-line"><strong>ที่</strong> [เลขที่หนังสือ] <span style="float:right"><strong>วันที่</strong> [วัน เดือน ปี พ.ศ.]</span></div>
+  <div class="doc-line"><strong>เรื่อง</strong> [ชื่อเรื่อง]</div>
+  <div class="doc-line"><strong>เรียน</strong> [ตำแหน่งผู้บังคับบัญชา/ผู้รับ]</div>
+  <p class="indent">[ย่อหน้า 1: ความเป็นมา/ข้อเท็จจริง/เหตุผล]</p>
+  <p class="indent">[ย่อหน้า 2: ข้อกฎหมาย ระเบียบ หรือข้อมูลประกอบการพิจารณา]</p>
+  <p class="indent">[ย่อหน้า 3: ข้อพิจารณาและข้อเสนอเพื่อโปรดพิจารณา/อนุมัติ/สั่งการ]</p>
+  <div class="right">([ชื่อ-นามสกุล])<br>[ตำแหน่ง]</div>
+  <div class="doc-line small">สิ่งที่ส่งมาด้วย [ถ้ามี]</div>
+ </div>
+ <div class="callout">การใช้แบบฟอร์มจริงให้ยึดแบบที่ 1 และแบบที่ 29 ท้ายระเบียบ รวมถึงแบบฟอร์มที่หน่วยงานกำหนดโดยชอบ ไม่ควรนำตัวอย่างโครงสร้างนี้ไปแทนแบบพิมพ์ทางการโดยไม่ตรวจสอบ</div>
+</section>
+
+<section class="section searchable" id="checklist">
+ <div class="section-head"><div class="section-num">✓</div><div><h2>Checklist ก่อนเสนอและส่งหนังสือ</h2><p class="lead">รายการตรวจทานสำหรับเจ้าหน้าที่ผู้จัดทำและเจ้าหน้าที่สารบรรณ</p></div></div>
+ <div class="grid2">
+  <div class="info-card"><h3>ตรวจเนื้อหาและรูปแบบ</h3><ul><li>ชนิดหนังสือถูกต้องกับผู้รับและวัตถุประสงค์</li><li>เรื่องสั้น ชัดเจน สื่อสารตรงประเด็น</li><li>คำขึ้นต้น/คำลงท้ายตรงตามฐานะผู้รับ</li><li>เลขที่ วันที่ และส่วนราชการครบถ้วน</li><li>อ้างถึงและสิ่งที่ส่งมาด้วยถูกต้อง</li><li>ตรวจคำผิด ตัวเลข ชื่อบุคคล และตำแหน่ง</li></ul></div>
+  <div class="info-card"><h3>ตรวจอำนาจและการส่ง</h3><ul><li>ผู้ลงนามมีอำนาจหรือมีคำสั่งมอบอำนาจ</li><li>ชั้นความเร็วถูกต้องและมีเหตุจำเป็น</li><li>ลงทะเบียนรับ/ส่งและเก็บหลักฐาน</li><li>ตรวจผู้รับและช่องทางก่อนส่ง</li><li>กรณีอีเมลใช้ที่อยู่กลางที่ประกาศจริง</li><li>ตรวจผลส่งและเก็บอีเมลตอบรับ</li></ul></div>
+ </div>
+</section>
+<div class="no-results" id="noResults">ไม่พบเนื้อหาที่ตรงกับคำค้น กรุณาลองใช้คำอื่น เช่น “รับหนังสือ” “เก็บ 10 ปี” หรือ “อีเมลกลาง”</div>
+<footer>คู่มือสรุปเพื่อการปฏิบัติงาน | อ้างอิงระเบียบสำนักนายกรัฐมนตรีว่าด้วยงานสารบรรณ พ.ศ. 2526 และที่แก้ไขเพิ่มเติมถึงฉบับที่ 4 พ.ศ. 2564<br>ควรตรวจสอบตัวบทและคำสั่งของส่วนราชการฉบับที่ใช้อยู่ก่อนดำเนินการในกรณีเฉพาะ</footer>
+</main>
+</div>
+<script>
+(function(){
+ const input=document.getElementById('searchInput');
+ const count=document.getElementById('searchCount');
+ const noResults=document.getElementById('noResults');
+ const sections=[...document.querySelectorAll('.searchable')];
+ const sidebar=document.getElementById('sidebar');
+ const menuBtn=document.getElementById('menuBtn');
+ const links=[...document.querySelectorAll('.navlink')];
+ const original=new Map();
+ sections.forEach(s=>original.set(s,s.innerHTML));
+ function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
+ function clearMarks(){sections.forEach(s=>{s.innerHTML=original.get(s)})}
+ function search(){
+  const q=input.value.trim();
+  clearMarks();
+  if(!q){sections.forEach(s=>s.style.display='');count.textContent='ค้นหาได้ทันทีทั้งคู่มือ';noResults.style.display='none';return}
+  const terms=q.split(/\s+/).filter(Boolean);
+  let shown=0,total=0;
+  sections.forEach(s=>{
+   const plain=s.textContent.toLowerCase();
+   const match=terms.every(t=>plain.includes(t.toLowerCase()));
+   s.style.display=match?'':'none';
+   if(match){shown++;total+=terms.reduce((n,t)=>n+(plain.split(t.toLowerCase()).length-1),0);
+    let html=s.innerHTML;
+    terms.sort((a,b)=>b.length-a.length).forEach(t=>{
+      const re=new RegExp('('+esc(t)+')(?![^<]*>)','gi');
+      html=html.replace(re,'<mark>$1</mark>');
+    });
+    s.innerHTML=html;
+   }
+  });
+  count.textContent='พบ '+shown+' หมวด จาก '+sections.length+' หมวด';
+  noResults.style.display=shown?'none':'block';
+ }
+ input.addEventListener('input',search);
+ menuBtn.addEventListener('click',()=>sidebar.classList.toggle('open'));
+ links.forEach(a=>a.addEventListener('click',()=>{links.forEach(x=>x.classList.remove('active'));a.classList.add('active');sidebar.classList.remove('open')}));
+ const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))}})},{rootMargin:'-20% 0px -70% 0px'});
+ document.querySelectorAll('main section[id]').forEach(s=>observer.observe(s));
+})();
+</script>
+</body>
+</html>
